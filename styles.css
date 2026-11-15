@@ -3,3 +3,39 @@
 @media(max-width:700px){.container{width:min(100% - 36px,520px)}.announcement-inner{font-size:10px}.site-header{height:72px}.brand-mark{width:38px;height:38px}.brand-copy strong{font-size:14px}.menu-toggle{display:flex;width:42px;height:42px;border:0;background:#f2f4f2;border-radius:8px;flex-direction:column;align-items:center;justify-content:center;gap:5px}.menu-toggle span{width:17px;height:2px;background:var(--navy)}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;padding:18px;background:#fff;box-shadow:0 15px 25px #172e3a12;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav>a{padding:14px 10px}.main-nav .nav-cta{text-align:center;margin-top:7px}.hero-layout{grid-template-columns:1fr;padding-top:65px;padding-bottom:38px;gap:5px}.hero{min-height:0}.hero h1{font-size:48px}.hero-copy>p{font-size:14px}.hero-art{height:340px;transform:none;margin-top:12px}.tool-card{width:min(360px,90%);padding:16px 18px 12px}.tool-illustration{max-height:235px}.orbit-one{width:370px;height:230px}.orbit-two{width:300px;height:290px}.tag-top{top:10px;right:-2px}.tag-bottom{bottom:15px;left:-2px}.art-sticker{width:72px;height:72px;font-size:9px;right:0;bottom:30px}.art-sticker b{font-size:8px}.hero-bottom{font-size:8px;letter-spacing:.08em}.section-pad{padding:75px 0}.section-heading{display:block;margin-bottom:30px}.section-heading h2,.about-copy h2,.location-copy h2{font-size:39px}.section-heading>p{margin-top:17px;font-size:13px}.category-grid{grid-template-columns:1fr 1fr;gap:10px}.category-card{padding:18px 16px;min-height:230px}.category-card h3{font-size:17px}.category-card p{font-size:11px}.category-number{top:23px;right:16px}.category-card>a{font-size:10px}.category-icon{width:38px;height:38px}.about-layout,.location-layout{grid-template-columns:1fr;gap:48px}.about-visual{height:390px;max-width:430px;width:100%;margin:auto}.about-panel{height:330px;width:75%;padding:28px}.about-panel>strong{font-size:32px;margin-top:32px}.about-note{bottom:30px}.about-copy>p,.location-copy>p{font-size:13px}.contact-band{padding:48px 0}.contact-band-inner{display:block}.contact-band h2{font-size:38px}.contact-band .button{margin-top:25px}.map-card{height:330px}.footer-main{padding:30px 0;min-height:0;display:grid;grid-template-columns:1fr auto;gap:15px}.footer-main>p{grid-column:1/-1;grid-row:2;margin:0}.footer-whatsapp{grid-column:2;grid-row:1}.footer-bottom{padding:15px 0;display:flex;align-items:flex-start;flex-direction:column;gap:7px;line-height:1.5}.floating-whatsapp{width:50px;height:50px;right:15px;bottom:15px}}
 @media(max-width:380px){.category-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-actions{align-items:stretch;flex-direction:column}.button{width:100%}.hero-art{height:300px}.art-tag{font-size:9px;padding:9px 11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Identidade visual alinhada à fachada real da loja */
+:root{--navy:#292541;--navy-2:#393252;--yellow:#f1b84b;--paper:#f8f7f4;--green:#368b68;--purple:#51416e}
+.announcement{background:#201d37}
+.announcement a{color:#f1b84b}
+.status-dot,.eyebrow span{background:#57aa7d}
+.hero:before{background:radial-gradient(ellipse at 80% 48%,rgba(67,139,104,.34),transparent 40%),linear-gradient(115deg,#292541 0%,#39304e 62%,#263e3b 100%)}
+.hero-grid{opacity:.11}
+.hero h1 em,.section-heading h2 em,.about-copy h2 em,.location-copy h2 em,.contact-band h2 em{color:#70bd91}
+.button-primary{background:#efb64b;color:#28243f}
+.nav-cta,.button-dark{background:#368b68;color:#fff}
+.nav-cta span,.button-dark span{color:#ffe0a0}
+.category-card.card-dark{background:#292541;border-color:#292541}
+.card-dark .category-icon{background:#354b4b}
+.category-card>a,.text-link{color:#368b68}
+.category-card.card-dark>a{color:#f1bd5b}
+.detail-icon{background:#e5f0e8;color:#327d5d}
+.about-shape{background:#6ba77c}
+.about-stamp{border-color:#76b88c;color:#76b88c}
+.contact-band{background:#292541}
+.hero-art{height:440px;position:relative;isolation:isolate}
+.hero-art:before{content:"";position:absolute;z-index:0;inset:16px 8px 16px 8px;border:7px solid rgba(255,255,255,.88);border-radius:17px;background:linear-gradient(180deg,rgba(31,27,51,.02) 35%,rgba(31,27,51,.62) 100%),url("assets/fachada.webp") center 48%/cover no-repeat;box-shadow:0 30px 75px rgba(8,13,23,.42);transform:rotate(1.2deg)}
+.hero-art>.art-orbit,.hero-art>.tool-card,.hero-art>.art-sticker{display:none}
+.hero-art>.art-tag{z-index:2;border:1px solid rgba(255,255,255,.65);box-shadow:0 12px 30px rgba(14,18,28,.22)}
+.hero-art>.tag-top{top:0;right:-5px;background:#fff;color:#292541}
+.hero-art>.tag-bottom{bottom:0;left:-6px;background:#368b68;color:#fff}
+.hero-art:after{content:"TEM DE TUDO LAGO AZUL  •  TRÊS RANCHOS - GO";position:absolute;z-index:2;right:25px;bottom:34px;color:#fff;font-size:9px;font-weight:800;letter-spacing:.15em;text-shadow:0 2px 8px #17132b}
+.map-card{border:5px solid #fff}
+.footer-whatsapp{color:#8ed1a6}
+@media(max-width:700px){
+ .hero-art{height:320px;margin:18px 4px 10px}
+ .hero-art:before{inset:12px 8px;border-width:5px;background-position:center 50%}
+ .hero-art>.tag-top{top:0;right:0}
+ .hero-art>.tag-bottom{bottom:0;left:0}
+ .hero-art:after{right:17px;bottom:26px;font-size:7px}
+}
