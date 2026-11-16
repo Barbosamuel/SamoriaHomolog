@@ -16,6 +16,6 @@ A raiz (`index.html`) é só um índice com links para os dois sites.
 4. Faça push na `main`: o workflow `.github/workflows/deploy-pages.yml` publica tudo automaticamente.
 
 ## Pendências por site
-**Tem de Tudo:** confirmar telefone/WhatsApp, horários, produtos e fotos próprias.
+**Tem de Tudo (v3):** dados da loja em `tem-de-tudo/assets/js/config.js`. Confirmar produtos reais de cada corredor e fotos próprias.
 
 **João e Maria:** o WhatsApp `(64) 99999-0000` é **fictício**, e os horários de atendimento e as categorias são sugestões. Substituir pelos dados reais antes de divulgar. Para trocar o número, procurar `5564999990000` na pasta `joao-e-maria/`.

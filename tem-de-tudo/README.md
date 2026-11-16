@@ -1,21 +1,22 @@
-# Tem de Tudo Lago Azul — site institucional
+# Tem de Tudo Lago Azul — site institucional (v3)
 
-Site institucional responsivo para a loja Tem de Tudo Lago Azul, em Três Ranchos-GO.
+Site estático (HTML + CSS + JS, sem build) da **Tem de Tudo Lago Azul**, agropecuária e ferragista em Três Ranchos-GO. Esta é a **v3 com motion design** (tema "pôr do sol no lago"), vinda do repositório `Barbosamuel/tem-de-tudo`.
 
 ## Estrutura
-- `index.html`: conteúdo, SEO básico e dados estruturados.
-- `styles.css`: identidade visual, layout responsivo e componentes.
-- `script.js`: menu mobile e ano automático no rodapé.
+```
+index.html
+style.css          ← visual e animações
+motion.js          ← sol, parallax, tilt, barra de progresso
+assets/
+  js/config.js     ← EDITE AQUI: WhatsApp, Instagram, horários
+  js/main.js       ← montador de lista de orçamento
+  img/             ← favicon, apple-touch-icon e foto da fachada
+```
 
-## Publicação
-Projeto estático, sem dependências de build. Pode ser servido diretamente por uma hospedagem estática (Cloudflare Pages ou Workers Static Assets).
+## Movimento
+Sol que se põe ao carregar e afunda ao rolar, estrelas e estrela cadente, ondas em loop, título palavra por palavra, foto da fachada flutuando, faixa de categorias, cards com inclinação 3D, botão de WhatsApp com pulso, barra de progresso e pino do mapa quicando. Respeita `prefers-reduced-motion`.
 
-## Antes da publicação definitiva
-Confirmar com a loja:
-- Endereço completo/número do imóvel (cadastros públicos e imagem de Street View mostram referências diferentes).
-- Telefone/WhatsApp e horário de funcionamento.
-- Categorias e produtos que realmente estão disponíveis.
-- Fotos próprias da fachada, interior, equipe e produtos.
-- Se há entrega, orçamento por WhatsApp e atendimento em feriados.
-
-Não há catálogo com preços ou estoque nesta versão. Os botões direcionam para conversa no WhatsApp.
+## Pendências
+- Confirmar com o lojista os produtos reais de cada corredor (as etiquetas dos cards são genéricas).
+- O mapa abre o link oficial da loja (https://maps.app.goo.gl/Zq46HJdVCuTLz5pq8).
+- Se a loja quiser, trocar a marca própria (T + pôr do sol) pelo logo da fachada.
