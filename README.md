@@ -1,21 +1,21 @@
-# Tem de Tudo Lago Azul — site institucional
+# MVP Meu Negócio
 
-Site institucional responsivo para a loja Tem de Tudo Lago Azul, em Três Ranchos-GO.
+Repositório com os sites de demonstração para o comércio local. Cada site é estático, fica em uma pasta própria e usa apenas caminhos relativos.
 
-## Estrutura
-- `index.html`: conteúdo, SEO básico e dados estruturados.
-- `styles.css`: identidade visual, layout responsivo e componentes.
-- `script.js`: menu mobile e ano automático no rodapé.
+| Site | Pasta | Endereço no GitHub Pages |
+|---|---|---|
+| Tem de Tudo Lago Azul | `tem-de-tudo/` | https://barbosamuel.github.io/MVP-MeuNegocio/tem-de-tudo/ |
+| João e Maria | `joao-e-maria/` | https://barbosamuel.github.io/MVP-MeuNegocio/joao-e-maria/ |
 
-## Publicação
-Projeto estático, sem dependências de build. Pode ser servido diretamente por uma hospedagem estática (Cloudflare Pages ou Workers Static Assets).
+A raiz (`index.html`) é só um índice com links para os dois sites.
 
-## Antes da publicação definitiva
-Confirmar com a loja:
-- Endereço completo/número do imóvel (cadastros públicos e imagem de Street View mostram referências diferentes).
-- Telefone/WhatsApp e horário de funcionamento.
-- Categorias e produtos que realmente estão disponíveis.
-- Fotos próprias da fachada, interior, equipe e produtos.
-- Se há entrega, orçamento por WhatsApp e atendimento em feriados.
+## Como adicionar um novo site
+1. Crie uma pasta com o nome do negócio (ex.: `nome-da-loja/`) contendo `index.html`, `styles.css`, `script.js` e `assets/`.
+2. Use somente caminhos relativos (`styles.css`, `assets/foto.webp`), nunca `/styles.css`.
+3. Adicione um card no `index.html` da raiz.
+4. Faça push na `main`: o workflow `.github/workflows/deploy-pages.yml` publica tudo automaticamente.
 
-Não há catálogo com preços ou estoque nesta versão. Os botões direcionam para conversa no WhatsApp.
+## Pendências por site
+**Tem de Tudo:** confirmar telefone/WhatsApp, horários, produtos e fotos próprias.
+
+**João e Maria:** o WhatsApp `(64) 99999-0000` é **fictício**, e os horários de atendimento e as categorias são sugestões. Substituir pelos dados reais antes de divulgar. Para trocar o número, procurar `5564999990000` na pasta `joao-e-maria/`.
