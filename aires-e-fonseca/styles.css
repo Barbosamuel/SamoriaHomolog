@@ -156,6 +156,15 @@ h2{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.06;letter-spacing:-.005em}
 .ft nav{display:flex;gap:26px;flex-wrap:wrap;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .ft nav a:hover{color:var(--gold-hi)}
 
+/* prova social */
+.proof{border-block:1px solid var(--hair);background:linear-gradient(90deg,rgba(200,161,90,.07),transparent 60%)}
+.proof .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,6vw,88px);align-items:center;padding-block:clamp(40px,6vw,72px)}
+.proof-n{display:flex;align-items:baseline;font:500 clamp(5rem,13vw,10rem)/.85 var(--f-display);font-variant-numeric:lining-nums tabular-nums;background:linear-gradient(180deg,var(--gold-hi),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.proof-n .plus{font-weight:400;font-size:.55em;margin-right:.04em;transform:translateY(-.12em)}
+.proof h2{font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.1;margin-bottom:14px}
+.proof p{margin:0;color:var(--mute);max-width:34em}
+@media (max-width:720px){.proof .wrap{grid-template-columns:minmax(0,1fr);gap:18px}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
 .js .rv.in{opacity:1;transform:none}

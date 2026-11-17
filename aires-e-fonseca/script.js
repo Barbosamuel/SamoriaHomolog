@@ -50,4 +50,17 @@
       navigator.clipboard.writeText(t).then(function(){say('Número copiado')},fallback);
     }catch(e){fallback()}
   });
+  var cnt=document.getElementById('cnt');
+  if(cnt&&!rm&&'IntersectionObserver' in window){
+    var to=+cnt.dataset.to,done=false;
+    new IntersectionObserver(function(es,o){
+      if(done||!es[0].isIntersecting)return;done=true;o.disconnect();
+      var t0=performance.now(),dur=1800;
+      (function step(t){
+        var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,4);
+        cnt.textContent=Math.round(to*e);
+        if(p<1)requestAnimationFrame(step);
+      })(t0);
+    },{threshold:.6}).observe(cnt);
+  }
 })();
