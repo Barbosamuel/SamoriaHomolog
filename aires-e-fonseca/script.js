@@ -63,4 +63,13 @@
       })(t0);
     },{threshold:.6}).observe(cnt);
   }
+  var wa=document.getElementById('waBub'),waX=document.getElementById('waX');
+  if(wa&&waX){
+    var seen=false;try{seen=sessionStorage.getItem('waBub')==='1'}catch(e){}
+    if(!seen){
+      setTimeout(function(){wa.hidden=false},rm?600:4500);
+      setTimeout(function(){wa.hidden=true},rm?600:4500+14000);
+    }
+    waX.addEventListener('click',function(){wa.hidden=true;try{sessionStorage.setItem('waBub','1')}catch(e){}});
+  }
 })();
