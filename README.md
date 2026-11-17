@@ -6,8 +6,9 @@ Repositório com os sites de demonstração para o comércio local. Cada site é
 |---|---|---|
 | Tem de Tudo Lago Azul | `tem-de-tudo/` | https://barbosamuel.github.io/MVP-MeuNegocio/tem-de-tudo/ |
 | João e Maria | `joao-e-maria/` | https://barbosamuel.github.io/MVP-MeuNegocio/joao-e-maria/ |
+| Aires & Fonseca Inteligência Contábil | `aires-e-fonseca/` | https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca/ |
 
-A raiz (`index.html`) é só um índice com links para os dois sites.
+A raiz (`index.html`) é só um índice com links para os sites.
 
 ## Como adicionar um novo site
 1. Crie uma pasta com o nome do negócio (ex.: `nome-da-loja/`) contendo `index.html`, `styles.css`, `script.js` e `assets/`.
@@ -19,3 +20,5 @@ A raiz (`index.html`) é só um índice com links para os dois sites.
 **Tem de Tudo (v3):** dados da loja em `tem-de-tudo/assets/js/config.js`. Confirmar produtos reais de cada corredor e fotos próprias.
 
 **João e Maria:** o WhatsApp `(64) 99999-0000` é **fictício**, e os horários de atendimento e as categorias são sugestões. Substituir pelos dados reais antes de divulgar. Para trocar o número, procurar `5564999990000` na pasta `joao-e-maria/`.
+
+**Aires & Fonseca:** o endereço da rua ainda não consta no site (só "Catalão – GO" e o link do Google Maps). Incluir quando confirmado, na seção Contato de `aires-e-fonseca/index.html`. Logo em baixa resolução (`assets/logo.png`); trocar por arquivo original se houver. Textos dos serviços são sugestões para revisão do cliente.
