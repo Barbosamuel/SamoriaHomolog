@@ -39,7 +39,7 @@
 
   var btn=document.getElementById('copy'),msg=document.getElementById('okmsg'),fone=document.getElementById('fone');
   function say(t){msg.textContent=t;setTimeout(function(){msg.textContent=''},2400)}
-  btn.addEventListener('click',function(){
+  if(btn)btn.addEventListener('click',function(){
     var t='(64) 3411-0647';
     function fallback(){
       var r=document.createRange();r.selectNodeContents(fone);
