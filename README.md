@@ -19,8 +19,4 @@ A raiz (`index.html`) é só um índice com links para os sites.
 ## Pendências por site
 **Tem de Tudo (v3):** dados da loja em `tem-de-tudo/assets/js/config.js`. Confirmar produtos reais de cada corredor e fotos próprias.
 
-**João e Maria:** o WhatsApp `(64) 99999-0000` é **fictício**, e os horários de atendimento e as categorias são sugestões. Substituir pelos dados reais antes de divulgar. Para trocar o número, procurar `5564999990000` na pasta `joao-e-maria/`.
-
-**Aires & Fonseca:** o endereço da rua ainda não consta no site (só "Catalão – GO" e o link do Google Maps). Incluir quando confirmado, na seção Contato de `aires-e-fonseca/index.html`. Logo em baixa resolução (`assets/logo.png`); trocar por arquivo original se houver. Textos dos serviços são sugestões para revisão do cliente.
-
-**Aires & Fonseca, página Sobre nós (`sobre.html`):** a história (trajetória, apresentação dos sócios) é **texto fictício de apresentação**; só 2015, os nomes e a condição de sócios foram informados. Substituir pela história real antes de divulgar. Fotos em `assets/lorena.jpg` e `assets/juliano.jpg`.
+**João e Maria:** WhatsApp (64) 99942-1583 e Instagram @joao_e_maria_kids_3r já são os reais da loja. Os horários de atendimento (seg–sex 8h–18h, sáb 8h–12h) e as descrições dos looks são sugestões: confirmar com a loja. Para trocar o número, procurar `5564999421583` na pasta `joao-e-maria/`. A página `joao-e-maria/natal.html` traz a galeria de Natal; depois das festas, basta remover o link do menu e o aviso do topo.

@@ -60,3 +60,60 @@ window.addEventListener(
   { passive: true }
 );
 onScroll();
+
+// ===== Natal: neve, luzinhas e contagem regressiva =====
+const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.querySelectorAll("[data-snow]").forEach((box) => {
+  if (reduceMotion) return;
+  const n = parseInt(box.getAttribute("data-snow"), 10) || 30;
+  for (let i = 0; i < n; i++) {
+    const f = document.createElement("i");
+    f.className = "flake";
+    const size = 3 + Math.random() * 6;
+    f.style.cssText =
+      "left:" + (Math.random() * 100).toFixed(1) + "%;" +
+      "width:" + size.toFixed(1) + "px;height:" + size.toFixed(1) + "px;" +
+      "opacity:" + (0.5 + Math.random() * 0.5).toFixed(2) + ";" +
+      "animation-duration:" + (9 + Math.random() * 12).toFixed(1) + "s;" +
+      "animation-delay:-" + (Math.random() * 20).toFixed(1) + "s;" +
+      "--dx:" + (Math.random() * 40 - 20).toFixed(0) + "px";
+    box.appendChild(f);
+  }
+});
+
+document.querySelectorAll("[data-lights]").forEach((box) => {
+  const path = box.querySelector("path");
+  if (!path) return;
+  const n = parseInt(box.getAttribute("data-lights"), 10) || 20;
+  const len = path.getTotalLength();
+  const colors = ["#e8837c", "#e6c27a", "#6fae8a", "#f4b0aa"];
+  for (let i = 0; i < n; i++) {
+    const pt = path.getPointAtLength((len * (i + 0.5)) / n);
+    const b = document.createElement("i");
+    b.className = "bulb";
+    b.style.left = ((pt.x / 1440) * 100).toFixed(2) + "%";
+    b.style.top = pt.y.toFixed(1) + "px";
+    b.style.setProperty("--c", colors[i % colors.length]);
+    b.style.setProperty("--dl", "-" + ((i * 0.37) % 2.4).toFixed(2) + "s");
+    box.appendChild(b);
+  }
+});
+
+document.querySelectorAll("[data-countdown]").forEach((el) => {
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const xmas = new Date(now.getFullYear(), 11, 25);
+  const days = Math.round((xmas - today) / 86400000);
+  const out = el.querySelector("[data-days]");
+  if (days > 1) {
+    out.textContent = days;
+    el.hidden = false;
+  } else if (days === 1) {
+    el.innerHTML = "🎄 É amanhã! Feliz Natal!";
+    el.hidden = false;
+  } else if (days === 0) {
+    el.innerHTML = "🎄 Feliz Natal!";
+    el.hidden = false;
+  }
+});

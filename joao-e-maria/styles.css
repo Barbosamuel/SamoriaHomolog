@@ -253,7 +253,7 @@ p{margin:0}
 }
 @media(max-width:600px){
   .card-grid{grid-template-columns:1fr}
-  .announcement-inner a{display:none}
+  .announcement-inner>a{display:none}
   .hero-card{left:0;bottom:2%}
   .hero-badge{width:76px;height:76px}
   .bunting i:nth-child(n+9){display:none}
@@ -266,3 +266,106 @@ p{margin:0}
   .js [data-reveal]{opacity:1;transform:none}
   .progress{display:none}
 }
+
+/* ===================== NATAL ===================== */
+:root{--berry:#e8837c;--berry-deep:#b8453e;--pine:#6fae8a;--gold:#e6c27a;--snow-bg:#d5efe0}
+.ann-link{font-weight:800;text-decoration:underline;text-decoration-color:var(--berry);text-decoration-thickness:2px;text-underline-offset:3px}
+.announcement-inner>span a:hover{text-decoration-thickness:3px}
+
+/* moldura padronizada das fotos */
+.frame{position:relative;margin:0;background:var(--white);padding:10px 10px 0;border-radius:28px;box-shadow:var(--shadow);transition:transform .45s cubic-bezier(.3,1.5,.5,1),box-shadow .3s;display:block;text-decoration:none;color:inherit}
+.frame:before{content:"";position:absolute;inset:5px;border-radius:23px;border:2px dashed var(--gold);opacity:.9;pointer-events:none;z-index:2}
+.frame:after{content:"";position:absolute;top:-10px;left:50%;width:84px;height:22px;border-radius:4px;transform:translateX(-50%) rotate(-3deg);background:repeating-linear-gradient(135deg,rgba(232,131,124,.7) 0 8px,rgba(255,255,255,.75) 8px 16px);box-shadow:0 2px 6px rgba(120,90,60,.15);z-index:3}
+.frame .ph{aspect-ratio:4/5;border-radius:19px;overflow:hidden;background:var(--peach);position:relative}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.frame:hover{transform:translateY(-8px) rotate(-1.2deg);box-shadow:0 26px 50px rgba(120,90,60,.2)}
+.frame:hover .ph img{transform:scale(1.06)}
+.frame figcaption{font-family:var(--display);text-align:center;color:var(--muted);padding:12px 8px 14px;font-size:1rem}
+.frame-cta .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:20px;background:linear-gradient(160deg,var(--peach),var(--butter) 60%,var(--mint))}
+.frame-cta strong{font-family:var(--display);font-size:1.7rem;line-height:1.1}
+.frame-cta small{color:var(--muted);font-weight:700}
+.frame-cta b{overflow-wrap:anywhere;max-width:100%;margin-top:10px;background:var(--white);padding:8px 14px;border-radius:999px;font-size:.88rem}
+.cta-star{font-size:2rem;color:var(--berry);animation:twinkle 3s ease-in-out infinite}
+.frame-cta{padding-bottom:10px}
+
+/* neve */
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.flake{position:absolute;top:-14px;border-radius:50%;background:#fff;box-shadow:0 0 5px rgba(120,160,140,.35);opacity:.9;animation:snowfall linear infinite}
+@keyframes snowfall{0%{transform:translate3d(0,-10px,0)}50%{transform:translate3d(var(--dx,14px),50vh,0)}100%{transform:translate3d(calc(var(--dx,14px)*-1),110vh,0)}}
+
+/* hero de Natal */
+.natal-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#e3f4ea,var(--snow-bg) 55%,#c4e6d3);padding:clamp(96px,10vw,128px) 0 clamp(90px,10vw,130px)}
+.natal-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:3}
+.natal-hero h1{font-size:clamp(2.3rem,5.2vw,3.8rem);margin:18px 0 20px}
+.natal-hero em,.natal-home em{color:var(--berry-deep)}
+.natal-hero .lead{color:#4b5f55}
+.countdown{display:inline-block;background:var(--white);border:2px solid var(--line);padding:8px 16px;border-radius:999px;font-weight:800;margin-top:22px;box-shadow:0 6px 16px rgba(120,90,60,.08)}
+.countdown b{color:var(--berry-deep);font-family:var(--display);font-size:1.15em}
+.countdown[hidden]{display:none}
+.natal-hero-art{position:relative;max-width:380px;width:100%;margin-inline:auto}
+.frame-lg{transform:rotate(2.2deg);animation:bob 7s ease-in-out infinite}
+.frame-lg:hover{transform:rotate(0) translateY(-6px)}
+.natal-hero-art .hero-badge{background:var(--berry);right:-30px;bottom:18%;z-index:4;box-shadow:0 12px 24px rgba(232,131,124,.5)}
+.natal-hero-art .hero-badge b{font-size:1.7rem}
+
+/* luzinhas */
+.lights{position:absolute;top:0;left:0;right:0;height:80px;z-index:4;pointer-events:none}
+.lights svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bulb{position:absolute;width:13px;height:18px;margin:-2px 0 0 -6px;border-radius:50% 50% 55% 55%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:glow 2.4s ease-in-out infinite;animation-delay:var(--dl)}
+.bulb:before{content:"";position:absolute;top:-5px;left:3px;width:7px;height:6px;border-radius:2px;background:#9d8b78}
+@keyframes glow{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+
+/* bolas penduradas */
+.orn-layer{position:absolute;inset:0;z-index:4;pointer-events:none}
+.orn{position:absolute;top:44px;width:34px;height:var(--len,50px);transform-origin:50% 0;animation:swing 4.2s ease-in-out infinite alternate;animation-delay:var(--dl,0s)}
+.orn:before{content:"";position:absolute;left:50%;top:0;width:2px;height:calc(100% - 30px);background:#b9a58f}
+.orn i{position:absolute;bottom:0;left:0;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 10%,transparent 11%),radial-gradient(circle at 50% 50%,var(--c),var(--c2));box-shadow:0 6px 12px rgba(120,90,60,.2)}
+.orn i:before{content:"";position:absolute;top:-6px;left:11px;width:12px;height:8px;border-radius:2px;background:var(--gold)}
+.o1{left:3%;--len:70px;--c:#f4b0aa;--c2:#e8837c;--dl:-.4s}
+.o2{left:44%;--len:54px;--c:#f6e1a6;--c2:#e6c27a;--dl:-1.6s}
+.o3{left:57%;--len:84px;--c:#b9e3cb;--c2:#6fae8a;--dl:-2.4s}
+.o4{right:3%;--len:66px;--c:#f4b0aa;--c2:#e8837c;--dl:-1s}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+
+/* seção de Natal na home */
+.natal-home{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--white),#e8f5ee 40%,var(--snow-bg))}
+.natal-home-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,70px);align-items:center}
+.natal-home-copy h2{margin:14px 0 16px}
+.natal-home-copy>p{color:#4b5f55;font-size:1.08rem}
+.natal-home-copy .hero-actions{margin:26px 0 0}
+.natal-home-frames{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:14px}
+.natal-home-frames .frame{padding:7px 7px 0;border-radius:22px}
+.natal-home-frames .frame:before{inset:3px;border-radius:19px;border-width:1.5px}
+.natal-home-frames .frame:after{width:56px;height:16px;top:-8px}
+.natal-home-frames .ph{border-radius:15px}
+.natal-home-frames figcaption{font-size:.82rem;padding:8px 4px 10px}
+.natal-home-frames .f1{transform:rotate(-3deg)}
+.natal-home-frames .f2{transform:translateY(-18px) rotate(1.5deg)}
+.natal-home-frames .f3{transform:rotate(-1.5deg)}
+.natal-home-frames .frame:hover{transform:translateY(-10px) rotate(0)}
+
+/* galeria */
+.gallery{background:var(--white)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;padding-top:10px}
+.looks{background:linear-gradient(180deg,var(--white),var(--cream))}
+
+@media(max-width:900px){
+  .natal-hero-grid,.natal-home-grid{grid-template-columns:1fr}
+  .natal-hero-art{max-width:320px}
+  .natal-hero-art .hero-badge{right:-8px}
+  .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .o2,.o3{display:none}
+}
+@media(max-width:600px){
+  .gallery-grid{gap:20px 14px}
+  .frame{padding:7px 7px 0;border-radius:22px}
+  .frame:before{inset:3px;border-radius:19px}
+  .frame figcaption{font-size:.88rem;padding:9px 4px 11px}
+  .frame-cta strong{font-size:1.25rem}
+  .frame-cta b{font-size:.72rem}
+  .natal-home-frames{gap:10px}
+  .natal-home-frames .f3{display:none}
+  .natal-home-frames{grid-template-columns:repeat(2,1fr)}
+  .o1{left:4%;--len:52px}.o4{--len:48px}
+}
+@media(prefers-reduced-motion:reduce){.snow{display:none}.bulb{opacity:1}}
