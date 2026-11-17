@@ -203,6 +203,22 @@ h2{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.06;letter-spacing:-.005em}
   .pt .role{margin:6px 0 0;letter-spacing:.2em}
 }
 
+/* WhatsApp flutuante */
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:flex-end;gap:12px;flex-direction:column}
+.wa-btn{position:relative;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12) inset;transition:transform .5s var(--ease),box-shadow .5s;animation:waIn .9s var(--ease) 1.2s both}
+.wa-btn svg{width:30px;height:30px}
+.wa-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:waPing 3.2s ease-out 2.4s infinite;pointer-events:none}
+.wa-btn:hover{transform:scale(1.08);box-shadow:0 14px 36px rgba(37,211,102,.35),0 10px 30px rgba(0,0,0,.45)}
+.wa-bub{position:relative;max-width:240px;padding:14px 38px 14px 16px;background:var(--ivory);color:#16161a;border-radius:14px 14px 4px 14px;box-shadow:0 14px 34px rgba(0,0,0,.45);font-size:14px;line-height:1.4;animation:waBub .7s var(--ease) both}
+.wa-bub b{display:block;font-weight:600;margin-bottom:2px}
+.wa-bub span{color:#4a4840}
+.wa-x{position:absolute;top:6px;right:8px;width:24px;height:24px;border:0;background:none;color:#6b675c;font-size:20px;line-height:1;cursor:pointer;border-radius:50%}
+.wa-x:hover{color:#16161a}
+@keyframes waIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes waBub{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes waPing{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+@media (max-width:420px){.wa-bub{max-width:200px}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
 .js .rv.in{opacity:1;transform:none}
