@@ -72,7 +72,7 @@
   var sc=$('c-cen');
   if(sc){
     var STD=27.91;
-    var rates={cbs27:11.3,pad:STD,r30:STD*0.7,r60:STD*0.4,zero:0};
+    var rates={cbs27:11.3,pad:STD,r30:STD*0.7,r40:STD*0.6,r50:STD*0.5,r60:STD*0.4,r70:STD*0.3,r80:STD*0.2,zero:0};
     var vi=$('c-val'),md=$('c-modo'),cp=$('c-comp'),pr=$('c-pers'),pw=$('c-pwrap');
     var g=function(){
       var key=sc.value,rate=key==='pers'?(parseFloat(String(pr.value).replace(',','.'))||0):rates[key];
