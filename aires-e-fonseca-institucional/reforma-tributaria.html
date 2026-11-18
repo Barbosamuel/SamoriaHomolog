@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Guia simples da Reforma Tributária do consumo: calendário 2026-2033, como o crédito funciona na cadeia e simuladores de CBS e IBS.">
+<meta name="theme-color" content="#0a0a0b">
+<title>Reforma Tributária | Aires & Fonseca Inteligência Contábil</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Aires & Fonseca Inteligência Contábil, início">
+      <span class="logo" role="img" aria-label="Logo Aires & Fonseca" style="width:34px"></span>
+      <span class="brand-t"><b>Aires &amp; Fonseca</b><i>Inteligência Contábil</i></span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a class="l" href="index.html">Início</a>
+      <a class="l" href="servicos.html">Serviços</a>
+      <a class="l" href="sobre.html">Sobre nós</a>
+      <div class="nav-dd">
+        <button class="l" type="button" aria-expanded="false" aria-haspopup="true" style="color:var(--ivory)">Guias <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+        <div class="dd-menu">
+          <a href="escala-5x2.html"><b>Escala 5x2</b><small>Guia e calculadora da nova jornada</small></a>
+          <a href="reforma-tributaria.html"><b>Reforma Tributária</b><small>Guia e simuladores de CBS e IBS</small></a>
+        </div>
+      </div>
+      <a class="l" href="contato.html">Contato</a>
+      <a class="btn" href="contato.html">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+<main id="topo">
+<section class="phead">
+  <div class="wrap">
+    <p class="crumb fade"><a href="index.html">Início</a><i></i><span>Reforma Tributária</span></p>
+    <h1><span class="ln"><span style="--d:0">Cinco viram dois.</span></span><span class="ln"><span style="--d:1"><em>E o que muda para você?</em></span></span></h1>
+    <p class="lead fade" style="--d:1">Um guia da Aires &amp; Fonseca para entender o que muda no imposto sobre o consumo, com um simulador do crédito na cadeia e uma calculadora de CBS e IBS.</p>
+    <div class="meta"><span>Atualizado em <b>17/11/2026</b></span><span>Valores dos simuladores são ilustrativos</span></div>
+  </div>
+</section>
+
+  <section class="sec" style="padding-top:clamp(40px,6vw,72px)">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">A troca</p><h2>Cinco tributos viram <em>dois.</em></h2><p>PIS, Cofins, IPI, ICMS e ISS dão lugar à CBS, federal, e ao IBS, de estados e municípios. O Imposto Seletivo entra como extra, para itens que fazem mal à saúde ou ao meio ambiente.</p></div>
+      <div class="merge rv">
+        <div class="mcol"><div class="mt"><b>PIS</b><span>federal</span></div><div class="mt"><b>Cofins</b><span>federal</span></div><div class="mt"><b>IPI</b><span>federal</span></div><div class="mt"><b>ICMS</b><span>estadual</span></div><div class="mt"><b>ISS</b><span>municipal</span></div></div>
+        <div class="marr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></div>
+        <div class="mcol"><div class="mt n"><b>CBS</b><span>federal</span></div><div class="mt n"><b>IBS</b><span>estados e municípios</span></div><div class="mt"><b>Imposto Seletivo</b><span>extra · alíquotas por lei</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec evo">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">Calendário</p><h2>Uma troca suave, <em>ano a ano.</em></h2><p>Toque em um ano para ver o que acontece e como ficam os tributos antigos e os novos.</p></div>
+      <div class="card rv">
+        <div class="yr-tabs" id="yr-tabs" role="tablist" aria-label="Anos da transição"></div>
+        <div class="yr-body">
+          <div><h4 id="yr-t"></h4><p id="yr-p"></p></div>
+          <div class="hbars in">
+            <div class="hb in"><span>PIS · Cofins · IPI</span><div class="tr"><div class="fl" id="b-pc"></div></div><b id="b-pcv"></b></div>
+            <div class="hb in"><span>ICMS · ISS</span><div class="tr"><div class="fl" id="b-ic"></div></div><b id="b-icv"></b></div>
+            <div class="hb in"><span>CBS</span><div class="tr"><div class="fl" id="b-cbs"></div></div><b id="b-cbsv" style="font-size:1.05rem"></b></div>
+            <div class="hb in"><span>IBS</span><div class="tr"><div class="fl" id="b-ibs"></div></div><b id="b-ibsv" style="font-size:1.05rem"></b></div>
+          </div>
+        </div>
+      </div>
+      <p class="note rv" style="margin-top:20px">A alíquota de referência da CBS para 2027 será fixada pelo Senado até 15/12/2026; o TCU calculou 11,3%. O IPI fica zerado a partir de 2027, exceto produtos que concorrem com a Zona Franca de Manaus.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">Simulador 1</p><h2>Cada etapa paga <em>só a sua parte.</em></h2><p>No novo modelo, o tributo pago na compra vira crédito na etapa seguinte. Mude os valores e a alíquota e compare com um sistema sem crédito, em que o tributo se acumula.</p></div>
+      <div class="card rv">
+        <div class="fld" style="max-width:420px"><label for="ch-rate">Alíquota ilustrativa: <span id="ch-ratev" style="color:var(--gold-hi)">10%</span></label><input id="ch-rate" type="range" min="5" max="30" step="0.5" value="10"></div>
+        <div class="chain">
+          <div class="stg"><h4>1. Produtor do insumo</h4><div class="fld"><label for="ch-1">Vende por (R$)</label><input id="ch-1" type="text" inputmode="decimal" autocomplete="off"></div><dl><dt>Tributo da etapa</dt><dd id="s0-t">—</dd><dt>Crédito recebido</dt><dd id="s0-c">—</dd><dt>Pago de fato</dt><dd class="pay" id="s0-p">—</dd></dl><div class="bar" aria-hidden="true"><i class="c" id="s0-bc"></i><i class="p" id="s0-bp"></i></div><span style="display:none" id="s0-v"></span></div>
+          <div class="stg"><h4>2. Indústria</h4><div class="fld"><label for="ch-2">Vende por (R$)</label><input id="ch-2" type="text" inputmode="decimal" autocomplete="off"></div><dl><dt>Tributo da etapa</dt><dd id="s1-t">—</dd><dt>Crédito recebido</dt><dd id="s1-c">—</dd><dt>Pago de fato</dt><dd class="pay" id="s1-p">—</dd></dl><div class="bar" aria-hidden="true"><i class="c" id="s1-bc"></i><i class="p" id="s1-bp"></i></div><span style="display:none" id="s1-v"></span></div>
+          <div class="stg"><h4>3. Comércio</h4><div class="fld"><label for="ch-3">Vende por (R$)</label><input id="ch-3" type="text" inputmode="decimal" autocomplete="off"></div><dl><dt>Tributo da etapa</dt><dd id="s2-t">—</dd><dt>Crédito recebido</dt><dd id="s2-c">—</dd><dt>Pago de fato</dt><dd class="pay" id="s2-p">—</dd></dl><div class="bar" aria-hidden="true"><i class="c" id="s2-bc"></i><i class="p" id="s2-bp"></i></div><span style="display:none" id="s2-v"></span></div>
+        </div>
+        <div class="cmp">
+          <div class="g"><span class="lab">Com crédito (novo modelo): total pago</span><b id="cmp-a">—</b><small id="cmp-as"></small></div>
+          <div><span class="lab">Sem crédito (tributo cumulativo): total pago</span><b id="cmp-b">—</b><small id="cmp-bs"></small></div>
+        </div>
+        <p class="sm" style="margin:16px 0 0">Valores e alíquota ilustrativos, só para entender o mecanismo. Não representam a carga real de nenhum produto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec evo">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">Simulador 2</p><h2>Quanto de CBS e IBS <em>em uma venda?</em></h2><p>Estime o imposto de uma operação e o saldo depois de descontar o crédito das compras. Escolha um cenário de alíquota ou digite a sua.</p></div>
+      <div class="card rv">
+        <div class="flds">
+          <div class="fld"><label for="c-cen">Cenário de alíquota</label><select id="c-cen"><option value="cbs27">2027: CBS (proposta do TCU, 11,3%)</option><option value="pad" selected>Modelo completo: padrão (estimativa ≈ 27,9%)</option><option value="r30">Redução de 30%</option><option value="r60">Redução de 60%</option><option value="zero">Alíquota zero</option><option value="pers">Personalizada</option></select></div>
+          <div class="fld" id="c-pwrap" hidden><label for="c-pers">Alíquota (%)</label><input id="c-pers" type="text" inputmode="decimal" autocomplete="off"></div>
+          <div class="fld"><label for="c-val">Valor da venda ou serviço (R$)</label><input id="c-val" type="text" inputmode="decimal" autocomplete="off"></div>
+          <div class="fld"><label for="c-modo">O valor informado é</label><select id="c-modo"><option value="sem">Sem imposto (base)</option><option value="com">Com imposto (preço final)</option></select></div>
+          <div class="fld"><label for="c-comp">Compras com crédito no mês (R$)</label><input id="c-comp" type="text" inputmode="decimal" autocomplete="off"></div>
+        </div>
+        <div class="outs">
+          <div class="out"><span>Alíquota usada</span><b id="o-rate">—</b></div>
+          <div class="out"><span>Valor sem imposto</span><b id="o-base">—</b></div>
+          <div class="out"><span>Imposto na venda</span><b id="o-tax">—</b></div>
+          <div class="out"><span>Preço final com imposto</span><b id="o-total">—</b></div>
+          <div class="out"><span>Crédito das compras</span><b id="o-cred">—</b></div>
+          <div class="out hi"><span id="o-paylab">Imposto a recolher (estimativa)</span><b id="o-pay">—</b><small id="o-carga" style="color:var(--mute)"></small></div>
+        </div>
+        <p class="note" style="margin-top:20px">Estimativa ilustrativa. Considera que todas as compras informadas geram crédito pela mesma alíquota e não leva em conta o Simples Nacional, créditos presumidos, regimes específicos nem o pagamento dividido (split payment). O valor real depende do seu regime e das regras finais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="hd">
+        <div class="rv"><p class="eyebrow">Cobrança no destino</p><h2>O imposto vai para onde está <em>o cliente.</em></h2></div>
+        <p class="rv" style="--d:1">Hoje, parte do ICMS fica com o estado de origem. No novo modelo, CBS e IBS são cobrados no destino: uma venda de Catalão (GO) para um cliente em São Paulo (SP) tem o IBS direcionado ao estado e ao município de São Paulo. A troca completa vai até 2033.</p>
+      </div>
+      <div class="perf">
+        <div class="pf2 rv"><span class="k">Comitê Gestor do IBS</span><h3>Milhares de regras viram uma</h3><p>Em vez de 27 legislações de ICMS e milhares de regras de ISS, um Comitê Gestor nacional cuida do IBS em nome de estados e municípios.</p></div>
+        <div class="pf2 rv" style="--d:1"><span class="k">Não cumulatividade</span><h3>Nota fiscal correta vira crédito</h3><p>Quem compra com nota correta aproveita o crédito. Por isso, cadastro de produtos e classificação fiscal ganham muito peso.</p></div>
+        <div class="pf2 rv" style="--d:2"><span class="k">Alíquotas diferenciadas</span><h3>Nem tudo paga a mesma alíquota</h3><p>Há alíquota padrão, reduções de 30% e 60%, e itens com alíquota zero. Algumas profissões regulamentadas, por exemplo, têm redução de 30%, conforme a Lei Complementar 214/2025.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec evo">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">E no seu caso?</p><h2>Escolha o <em>seu perfil.</em></h2></div>
+      <div class="card rv" data-tabs>
+        <div class="tabs"><button class="chip" type="button" data-tab="p1" aria-pressed="true">MEI</button><button class="chip" type="button" data-tab="p2" aria-pressed="false">Simples Nacional</button><button class="chip" type="button" data-tab="p3" aria-pressed="false">Lucro Presumido e Real</button><button class="chip" type="button" data-tab="p4" aria-pressed="false">Profissional liberal</button></div>
+        <div class="tp on" id="p1"><h3>MEI</h3><p class="sm" style="max-width:46em">O MEI segue com regras próprias e guia fixa mensal. O efeito principal é indireto: empresas clientes passam a calcular crédito de CBS e IBS e podem comparar fornecedores. Vale manter as notas e os cadastros organizados e conversar com o contador sobre o impacto na sua carteira de clientes.</p></div>
+        <div class="tp" id="p2"><h3>Simples Nacional</h3><p class="sm" style="max-width:46em">A empresa do Simples segue com a guia única (DAS) e poderá optar por apurar CBS e IBS fora do Simples. A escolha muda o crédito que o seu cliente aproveita, então depende de quem compra de você. Faça a simulação com o contador antes de decidir.</p></div>
+        <div class="tp" id="p3"><h3>Lucro Presumido e Real</h3><p class="sm" style="max-width:46em">É o grupo que sente a maior mudança: CBS no lugar de PIS e Cofins a partir de 2027 e crédito amplo sobre as compras. Revise precificação, contratos e a organização fiscal, e confirme com o contador se o regime continua sendo o melhor para 2027.</p></div>
+        <div class="tp" id="p4"><h3>Profissional liberal</h3><p class="sm" style="max-width:46em">Prestadores de serviços terão a mudança de ISS para IBS ao longo da transição. Algumas profissões regulamentadas têm redução de 30% na alíquota, conforme a Lei Complementar 214/2025. A forma de tributação (pessoa física, MEI ou empresa) faz diferença e deve ser analisada caso a caso.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">O que fazer agora</p><h2>Cinco passos para atravessar a mudança <em>com calma.</em></h2><p>Marque cada passo conforme avança. O seu progresso fica guardado neste aparelho.</p></div>
+      <div class="progress rv"><span data-steps-txt="reforma">0 de 5 passos</span><div class="tr"><div class="fl" data-steps-fill="reforma"></div></div></div>
+      <div class="ck rv" data-steps="reforma"><label><input type="checkbox"><span class="bx"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span class="tx"><b>Confira o emissor de notas e o cadastro de produtos</b><span>Veja se o seu sistema já preenche CBS e IBS e se a classificação fiscal dos itens está correta.</span></span></label><label><input type="checkbox"><span class="bx"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span class="tx"><b>Confirme com o contador o regime para 2027</b><span>Simples, Presumido ou Real: avalie se o regime atual continua sendo o melhor.</span></span></label><label><input type="checkbox"><span class="bx"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span class="tx"><b>Revise preços e contratos de longo prazo</b><span>Considere os novos créditos e a forma como o imposto aparece no preço.</span></span></label><label><input type="checkbox"><span class="bx"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span class="tx"><b>Simule cenários quando a alíquota da CBS for fixada</b><span>O Senado deve definir a alíquota de referência até 15/12/2026.</span></span></label><label><input type="checkbox"><span class="bx"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span class="tx"><b>Mantenha documentos e cadastros organizados</b><span>No novo modelo, organização vira crédito: nota fiscal correta é imposto recuperado.</span></span></label></div>
+    </div>
+  </section>
+
+  <section class="sec evo">
+    <div class="wrap">
+      <div class="sec-h rv"><p class="eyebrow">Perguntas frequentes</p><h2>Dúvidas sobre a <em>reforma.</em></h2></div>
+      <div class="faq rv"><details><summary>O que é a Reforma Tributária do consumo?</summary><div class="a"><p>É a troca de cinco tributos sobre o consumo (PIS, Cofins, IPI, ICMS e ISS) por dois: a CBS, federal, e o IBS, de estados e municípios. Há ainda o Imposto Seletivo, para itens que fazem mal à saúde ou ao meio ambiente. A transição vai de 2026 a 2033.</p></div></details><details><summary>O que muda em 2026 para a minha empresa?</summary><div class="a"><p>2026 é um ano de teste. A nota fiscal passa a trazer CBS (0,9%) e IBS (0,1%) para as empresas obrigadas, sem custo adicional para quem cumpre as obrigações acessórias. Os prazos de documentos fiscais eletrônicos têm sido ajustados por atos oficiais, então vale acompanhar com o contador.</p></div></details><details><summary>Quem está no Simples Nacional ou é MEI precisa fazer algo?</summary><div class="a"><p>O Simples Nacional e o MEI seguem com regras próprias. As empresas do Simples poderão optar por apurar CBS e IBS pelo regime regular, o que muda o crédito que os clientes aproveitam. A decisão depende do perfil dos seus clientes e deve ser avaliada caso a caso com o contador.</p></div></details><details><summary>Quando ICMS e ISS deixam de existir?</summary><div class="a"><p>De forma gradual: a partir de 2029 eles caem para 90% e vão reduzindo até 60% em 2032. Em 2033, deixam de existir e o novo modelo fica completo.</p></div></details><details><summary>Qual será a alíquota da CBS e do IBS?</summary><div class="a"><p>A alíquota de referência da CBS para 2027 será fixada pelo Senado até 15/12/2026. O TCU calculou 11,3%. Para o conjunto CBS e IBS no modelo completo, as estimativas giram em torno de 28%, sem caráter oficial. Muitos setores terão alíquota reduzida ou zerada.</p></div></details><details><summary>Os simuladores desta página dão o valor exato do meu imposto?</summary><div class="a"><p>Não. Eles mostram o mecanismo e uma estimativa com alíquotas ilustrativas. O valor real depende do seu regime, dos produtos e serviços, dos benefícios aplicáveis e das regras finais. Para o seu caso, fale com a nossa equipe.</p></div></details></div>
+      <div class="note rv" style="margin-top:34px"><b>Importante.</b> Este guia explica o básico, está atualizado até novembro de 2026 e não substitui a análise do seu caso. As alíquotas dos simuladores são ilustrativas, e a alíquota total de cerca de 28% é uma estimativa sem caráter oficial.</div>
+      <div class="src rv"><h4>Fontes</h4><ul>
+        <li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener">Lei Complementar nº 214/2025 (Planalto)</a></li>
+        <li><a href="https://brasil61.com/n/reforma-tributaria-aliquota-da-cbs-deve-ser-definida-pelo-senado-ate-15-de-dezembro-bras2617397.amp" target="_blank" rel="noopener">Brasil 61: alíquota da CBS deve ser definida pelo Senado até 15 de dezembro (29/10/2026)</a></li>
+      </ul></div>
+    </div>
+  </section>
+<section class="sec fcta">
+  <div class="wrap">
+    <div class="hd" style="margin-bottom:0;align-items:center">
+      <div class="rv"><h2>Quer saber o que muda <em>para o seu negócio?</em></h2></div>
+      <div class="rv" style="--d:1;display:flex;flex-direction:column;gap:22px;align-items:flex-start">
+        <p>Nossa equipe acompanha cada etapa da Reforma Tributária e pode simular o impacto para a sua empresa.</p>
+        <div class="cta" style="margin-top:0"><a class="btn solid" href="https://wa.me/5564981394288?text=Ol%C3%A1%21%20Vim%20pelo%20guia%20da%20Reforma%20Tribut%C3%A1ria%20no%20site%20da%20Aires%20%26%20Fonseca%20e%20gostaria%20de%20saber%20o%20que%20muda%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Falar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="btn" href="contato.html">Outras formas de contato</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="brand"><span class="logo" role="img" aria-label="Logo Aires & Fonseca"></span><span class="brand-t"><b>Aires &amp; Fonseca</b><i>Inteligência Contábil</i></span></div>
+        <p>Contabilidade com linguagem clara e olhar para o futuro, em Catalão–GO desde 2015.</p>
+      </div>
+      <div><h5>Navegação</h5><ul><li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+      <div><h5>Guias</h5><ul><li><a href="escala-5x2.html">Escala 5x2</a></li><li><a href="reforma-tributaria.html">Reforma Tributária</a></li></ul></div>
+      <div><h5>Contato</h5><ul><li>(64) 3411-0647</li><li><a href="https://wa.me/5564981394288" target="_blank" rel="noopener">WhatsApp (64) 98139-4288</a></li><li><a href="https://www.instagram.com/airesefonsecacontabil/" target="_blank" rel="noopener">@airesefonsecacontabil</a></li><li><a href="https://maps.app.goo.gl/LmDDqvH3npPuqTA76" target="_blank" rel="noopener">Catalão – GO</a></li></ul></div>
+    </div>
+    <div class="ft-bot"><small>© <span data-year>2026</span> Aires &amp; Fonseca Inteligência Contábil. Todos os direitos reservados.</small><small>Os guias trazem orientações gerais e não substituem a análise do seu caso.</small></div>
+  </div>
+</footer>
+
+<div class="wa" id="wa">
+  <div class="wa-bub" id="waBub" hidden>
+    <button class="wa-x" type="button" id="waX" aria-label="Fechar aviso">×</button>
+    <b>Olá! Podemos ajudar?</b>
+    <span>Fale com a nossa equipe pelo WhatsApp.</span>
+  </div>
+  <a class="wa-btn" href="https://wa.me/5564981394288?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Aires%20%26%20Fonseca%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+</div>
+<script src="script.js?v=1"></script>
+<script src="reforma.js?v=1"></script>
+</body>
+</html>
