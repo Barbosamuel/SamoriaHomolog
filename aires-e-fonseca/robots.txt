@@ -1,0 +1,5 @@
+# Páginas ainda com noindex (versão de apresentação). Rode tools/trocar-dominio.sh com --indexar antes de lançar.
+User-agent: *
+Allow: /
+
+Sitemap: https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca/sitemap.xml

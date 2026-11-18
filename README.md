@@ -22,3 +22,16 @@ A raiz (`index.html`) é só um índice com links para os sites.
 
 **João e Maria:** WhatsApp (64) 99942-1583 e Instagram @joao_e_maria_kids_3r já são os reais da loja. Os horários de atendimento (seg–sex 8h–18h, sáb 8h–12h) e as descrições dos looks são sugestões: confirmar com a loja. Para trocar o número, procurar `5564999421583` na pasta `joao-e-maria/`. A página `joao-e-maria/natal.html` traz a galeria de Natal; depois das festas, basta remover o link do menu e o aviso do topo.
 **Aires & Fonseca (institucional):** versão multipágina (início, serviços, sobre, contato, guias da escala 5x2 e da Reforma Tributária, com calculadoras). Os textos de serviços, "Sobre nós" e dos sócios são sugestões/fictícios para apresentação. Os guias refletem a situação em **17/11/2026** (EC 141/2026, liminar do STF de 12/11/2026 ainda sujeita a referendo do Plenário, alíquota da CBS a ser fixada pelo Senado até 15/12/2026): revisar a cada mudança. Divisores 210/200 e o efeito do 2º DSR sobre comissões são entendimentos, ainda sem regulamentação. Mesmo endereço da rua pendente da versão simples.
+
+## SEO e publicação (Cloudflare Pages)
+Cada pasta já traz `404.html`, `robots.txt`, `sitemap.xml`, canonical, Open Graph e dados estruturados (JSON-LD). Hoje tudo aponta para o endereço provisório do GitHub Pages.
+
+Ao comprar o domínio de um site e publicá-lo na Cloudflare (um projeto Pages por pasta, com a pasta do site como diretório de saída):
+1. Rode `tools/trocar-dominio.sh <pasta> https://www.dominio.com.br` para trocar o endereço provisório pelo real em todas as páginas, no sitemap e no robots.
+2. **Aires & Fonseca (as duas versões)** ainda têm `noindex`, de propósito (textos fictícios e endereço da rua pendentes). No lançamento, rode o mesmo script com `--indexar` no final.
+3. Envie o `sitemap.xml` no Google Search Console e crie/atualize o Perfil da Empresa no Google com os mesmos dados do site.
+
+Observações:
+- O `404.html` usa caminhos com `/` e só funciona quando o site está na raiz de um domínio (não no GitHub Pages em subpasta).
+- O JSON-LD de **Tem de Tudo** e **Aires & Fonseca** não traz horário de funcionamento (não confirmado). Os da Aires & Fonseca também não trazem rua nem CEP. Adicionar quando confirmados.
+- O JSON-LD de **João e Maria** não traz CEP nem horário (sugestões a confirmar com a loja).

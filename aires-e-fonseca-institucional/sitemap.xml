@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Páginas ainda com noindex (versão de apresentação). Antes de enviar ao Search Console, rode tools/trocar-dominio.sh com a opção indexar. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/</loc></url>
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/servicos.html</loc></url>
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/sobre.html</loc></url>
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/contato.html</loc></url>
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/escala-5x2.html</loc></url>
+  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/reforma-tributaria.html</loc></url>
+</urlset>

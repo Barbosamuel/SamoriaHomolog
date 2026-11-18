@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barbosamuel.github.io/MVP-MeuNegocio/tem-de-tudo/sitemap.xml
