@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca-institucional/sitemap.xml
+Sitemap: https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca-institucional/sitemap.xml
