@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Páginas ainda com noindex (versão de apresentação). Antes de enviar ao Search Console, rode tools/trocar-dominio.sh com a opção indexar. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca/</loc></url>
-  <url><loc>https://barbosamuel.github.io/MVP-MeuNegocio/aires-e-fonseca/sobre.html</loc></url>
+  <url><loc>https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca/</loc></url>
+  <url><loc>https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca/sobre.html</loc></url>
 </urlset>

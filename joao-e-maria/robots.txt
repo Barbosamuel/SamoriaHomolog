@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://barbosamuel.github.io/MVP-MeuNegocio/joao-e-maria/sitemap.xml
+Sitemap: https://barbosamuel.github.io/SamoriaHomolog/joao-e-maria/sitemap.xml

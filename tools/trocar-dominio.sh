@@ -8,7 +8,7 @@ pasta="${1:?informe a pasta do site}"; dominio="${2:?informe o domínio com http
 dominio="${dominio%/}"
 cd "$(dirname "$0")/.."
 [ -d "$pasta" ] || { echo "Pasta não encontrada: $pasta" >&2; exit 1; }
-antigo="https://barbosamuel.github.io/MVP-MeuNegocio/${pasta}"
+antigo="https://barbosamuel.github.io/SamoriaHomolog/${pasta}"
 arquivos=$(find "$pasta" -maxdepth 1 \( -name '*.html' -o -name 'sitemap.xml' -o -name 'robots.txt' \))
 for f in $arquivos; do sed -i "s|${antigo}|${dominio}|g" "$f"; done
 if [ "$flag" = "--indexar" ]; then
