@@ -179,12 +179,10 @@
     };
     const restart = () => {
       clearInterval(timer);
-      if (!reduce) timer = setInterval(() => { if (!slider.classList.contains("paused")) go(cur + 1); }, 6000);
+      if (!reduce) timer = setInterval(() => { if (!slider.classList.contains("paused")) go(cur + 1); }, 4000);
     };
     slider.querySelector(".sl-prev").addEventListener("click", () => go(cur - 1, true));
     slider.querySelector(".sl-next").addEventListener("click", () => go(cur + 1, true));
-    slider.addEventListener("mouseenter", () => slider.classList.add("paused"));
-    slider.addEventListener("mouseleave", () => slider.classList.remove("paused"));
     document.addEventListener("visibilitychange", () => slider.classList.toggle("paused", document.hidden));
     slider.tabIndex = 0;
     slider.addEventListener("keydown", (e) => {

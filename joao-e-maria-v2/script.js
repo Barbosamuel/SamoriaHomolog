@@ -181,12 +181,10 @@ document.querySelectorAll("[data-countdown]").forEach((el) => {
     };
     const restart = () => {
       clearInterval(timer);
-      if (!reduce) timer = setInterval(() => { if (!paused && !document.hidden) go(cur + 1); }, 6500);
+      if (!reduce) timer = setInterval(() => { if (!paused && !document.hidden) go(cur + 1); }, 4000);
     };
     slider.querySelector(".kprev").addEventListener("click", () => go(cur - 1, true));
     slider.querySelector(".knext").addEventListener("click", () => go(cur + 1, true));
-    slider.addEventListener("mouseenter", () => (paused = true));
-    slider.addEventListener("mouseleave", () => (paused = false));
     slider.tabIndex = 0;
     slider.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") go(cur - 1, true);
