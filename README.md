@@ -8,6 +8,7 @@ Repositório com os sites de demonstração para o comércio local. Cada site é
 |---|---|---|
 | Tem de Tudo Lago Azul | `tem-de-tudo/` | https://barbosamuel.github.io/SamoriaHomolog/tem-de-tudo/ |
 | João e Maria | `joao-e-maria/` | https://barbosamuel.github.io/SamoriaHomolog/joao-e-maria/ |
+| João e Maria · versão 2 (carrossel e fotos) | `joao-e-maria-v2/` | https://barbosamuel.github.io/SamoriaHomolog/joao-e-maria-v2/ |
 | Malu Store | `malu-store/` | https://barbosamuel.github.io/SamoriaHomolog/malu-store/ |
 | Malu Store · versão 2 (carrossel e fotos) | `malu-store-v2/` | https://barbosamuel.github.io/SamoriaHomolog/malu-store-v2/ |
 | Aires & Fonseca Inteligência Contábil | `aires-e-fonseca/` | https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca/ |
@@ -26,6 +27,8 @@ A raiz (`index.html`) é só um índice com links para os sites.
 
 **João e Maria:** WhatsApp (64) 99942-1583 e Instagram @joao_e_maria_kids_3r já são os reais da loja. Os horários de atendimento (seg–sex 8h–18h, sáb 8h–12h) e as descrições dos looks são sugestões: confirmar com a loja. Para trocar o número, procurar `5564999421583` na pasta `joao-e-maria/`. A página `joao-e-maria/natal.html` traz a galeria de Natal; depois das festas, basta remover o link do menu e o aviso do topo.
 **Malu Store:** loja de moda e beleza da mesma dona do João e Maria (mesma porta, duas fachadas); os dois sites se ligam. O WhatsApp usa o link da bio do Instagram (`wa.link/2fs8kd`); trocar por `wa.me/55DDDNÚMERO` quando o número for confirmado, para ter mensagem pronta e mostrar o número na tela. Horário aparece como "consulte pelo WhatsApp" até a loja confirmar. Sem fotos por enquanto: as do Instagram são de campanhas das marcas; pedir fotos próprias da loja e da fachada.
+
+**João e Maria · versão 2:** carrossel com títulos letra por letra, categorias com foto (Pexels, crianças e brincadeiras), fotos reais da loja (de `joao-e-maria/assets/`), pagamento e entrega e faixa da família ligada à `malu-store-v2/` (e vice-versa). Tem `noindex`. Pagamento, entrega, embalagem de presente, troca, sacolinha e horário são **fictícios, a confirmar**. Fotos de crianças do Pexels são ilustrativas; as fotos reais de crianças da loja precisam de autorização dos pais.
 
 **Malu Store · versão 2:** opção com carrossel de destaques, categorias com foto, inspirações e pagamento/entrega. Tem `noindex` (é alternativa à versão 1). **Fictícios, a confirmar com a loja:** horário (seg–sex 8h–18h, sáb 8h–13h), Pix/crédito em até 3x/débito/dinheiro, entrega no mesmo dia em Três Ranchos até as 15h, envio pelos Correios, sacolinha condicional e troca em 7 dias. Fotos do Pexels (licença livre, carregadas direto de images.pexels.com); trocar por fotos da loja quando houver. O WhatsApp é configurado em `script.js` (`WA_NUMERO`).
 
