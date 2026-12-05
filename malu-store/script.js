@@ -3,7 +3,7 @@
   // Coloque aqui o número da Malu Store (55 + DDD + número, só dígitos), ex.: "5564999990000".
   // Com o número preenchido, todo botão abre o WhatsApp com a mensagem pronta
   // "Olá, vim pelo site da Malu Store! ...". Vazio, os botões usam o link da bio do Instagram.
-  const WA_NUMERO = "";
+  const WA_NUMERO = "5564999421583";
   const WA_PREFIXO = "Olá, vim pelo site da Malu Store!";
   if (/^\d{12,13}$/.test(WA_NUMERO)) {
     document.querySelectorAll("a[data-wa]").forEach((a) => {

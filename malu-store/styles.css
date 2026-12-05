@@ -147,12 +147,28 @@ a{color:inherit}
 .f-links{display:flex;flex-wrap:wrap;gap:12px}
 .f-links a{text-decoration:none;padding:10px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-size:.9rem;transition:background .3s,color .3s}
 .f-links a:hover{background:var(--ivory);color:var(--espresso)}
-.f-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0 26px;font-size:.85rem;color:#cdb8aa}
+.f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;border-top:1px solid rgba(255,255,255,.14);padding:18px 0 26px;font-size:.85rem;color:#cdb8aa}
 
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--espresso);color:var(--ivory);display:grid;place-content:center;box-shadow:0 14px 30px rgba(59,42,36,.35);transition:transform .35s}
 .wa-float svg{width:28px;height:28px}
 .wa-float:hover{transform:scale(1.08)}
 .wa-float:before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--gold);animation:ping 2.8s ease-out infinite}
+
+/* banner em arco com foto */
+.hero-mark{width:min(540px,100%);aspect-ratio:auto;display:block;padding:18px 0 9% 0}
+.arch{position:relative;margin:0 0 0 auto;width:76%;aspect-ratio:3/4.1;border-radius:999px 999px 8px 8px;overflow:hidden;background:linear-gradient(160deg,var(--nude),#d9c1b3);box-shadow:0 40px 80px rgba(90,60,45,.22);z-index:1}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.12) saturate(.92) brightness(1.02);transform:scale(1.08);animation:kenburns 22s ease-in-out infinite alternate}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,42,36,0) 55%,rgba(59,42,36,.45));pointer-events:none}
+.arch figcaption{position:absolute;right:22px;bottom:20px;z-index:1;font:italic 500 1.15rem/1 var(--serif);color:#fbf1ea;letter-spacing:.04em;opacity:0;animation:fadeIn 1s ease 2.4s forwards}
+.arch-line{position:absolute;top:0;right:-14px;width:76%;aspect-ratio:3/4.1;border:1px solid var(--gold);border-radius:999px 999px 8px 8px;opacity:0;transform:translate(10px,-10px);animation:archIn 1.6s cubic-bezier(.2,.8,.2,1) 1s forwards}
+.badge{position:absolute;left:0;bottom:0;width:50%;aspect-ratio:1;display:grid;place-items:center;container-type:inline-size;z-index:2}
+.badge .medallion{width:84%}
+.badge .m-script{font-size:31cqi}
+.badge .m-store{font-size:7.4cqi;margin:2cqi 0 0 34%}
+.badge .m-line{margin:4.5cqi 0 3.2cqi}
+.badge .m-sub{font-size:3.5cqi}
+@keyframes kenburns{from{transform:scale(1.08) translate(0,0)}to{transform:scale(1.18) translate(-2%,-3%)}}
+@keyframes archIn{to{opacity:1;transform:translate(0,0)}}
 
 /* movimento extra */
 .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .08em .1em 0;margin-right:-.08em}
@@ -197,7 +213,7 @@ a{color:inherit}
 
 @media(max-width:900px){
   .hero-grid,.family-in,.visit-in{grid-template-columns:minmax(0,1fr)}
-  .hero-mark{width:min(360px,88%)}
+  .hero-mark{width:min(440px,100%);margin-top:10px}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .gifts-in{flex-direction:column;align-items:flex-start}
   .menu-toggle{display:block}
@@ -217,6 +233,7 @@ a{color:inherit}
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition:none!important}
   .ring .draw{stroke-dashoffset:0}.m-line{transform:none}
-  .m-script{clip-path:none}.m-store,.m-sub{opacity:1}.card svg path{stroke-dashoffset:0}
+  .m-script{clip-path:none}.arch img{transform:none}.arch-line,.arch figcaption{opacity:1;transform:none}.m-store,.m-sub{opacity:1}.card svg path{stroke-dashoffset:0}
   .js [data-reveal]{opacity:1;transform:none}
 }
+.f-bottom a{color:inherit}
